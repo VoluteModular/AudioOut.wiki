@@ -1,4 +1,4 @@
-![](https://github.com/VoluteModular/AudioOut/blob/main/AudioOut.jpg)
+
 This is a simple Eurorack Module that converts hot Eurorack audio levels down in order to connect to a mixer. It also converts 3.5mm mono jacks to 1/4" mono.
 
 There is a three-way switch that selects an attenuation level. The panel is not labelled so that it can be flipped and used on either side of a case.
